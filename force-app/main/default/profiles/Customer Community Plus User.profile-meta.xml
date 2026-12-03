@@ -1,10 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Profile xmlns="http://soap.sforce.com/2006/04/metadata">
     <classAccesses>
-        <apexClass>AcceptAsApplicantDiag</apexClass>
-        <enabled>false</enabled>
-    </classAccesses>
-    <classAccesses>
         <apexClass>AcceptanceJourneyTest</apexClass>
         <enabled>false</enabled>
     </classAccesses>
@@ -22,10 +18,6 @@
     </classAccesses>
     <classAccesses>
         <apexClass>AdmissionService</apexClass>
-        <enabled>false</enabled>
-    </classAccesses>
-    <classAccesses>
-        <apexClass>AllocateAsAdmissionsDiag</apexClass>
         <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
@@ -309,10 +301,6 @@
         <enabled>false</enabled>
     </classAccesses>
     <classAccesses>
-        <apexClass>OfferProbeDiag</apexClass>
-        <enabled>false</enabled>
-    </classAccesses>
-    <classAccesses>
         <apexClass>PaymentRecordAction</apexClass>
         <enabled>false</enabled>
     </classAccesses>
@@ -518,14 +506,6 @@
     </classAccesses>
     <classAccesses>
         <apexClass>TransferSubmitAction</apexClass>
-        <enabled>false</enabled>
-    </classAccesses>
-    <classAccesses>
-        <apexClass>ZProbe</apexClass>
-        <enabled>false</enabled>
-    </classAccesses>
-    <classAccesses>
-        <apexClass>ZProbeDiag</apexClass>
         <enabled>false</enabled>
     </classAccesses>
     <custom>false</custom>
