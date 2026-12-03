@@ -5,3 +5,10 @@ node_modules/
 .env
 authurl*.txt
 *.key
+additional/_cb_*
+additional/cb-reporting-backup-*
+additional/backup-invalid-role-apps-v1/
+additional/local-backups/
+additional/cb-audit/
+additional/*.zip
+additional/acc_log.txt
