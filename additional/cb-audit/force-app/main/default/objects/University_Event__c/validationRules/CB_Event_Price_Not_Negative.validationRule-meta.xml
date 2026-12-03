@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CB_Event_Price_Not_Negative</fullName>
-    <active>true</active>
-    <description>The price cannot be negative.</description>
-    <errorConditionFormula>Price__c &lt; 0</errorConditionFormula>
-    <errorDisplayField>Price__c</errorDisplayField>
-    <errorMessage>The price cannot be negative.</errorMessage>
-</ValidationRule>

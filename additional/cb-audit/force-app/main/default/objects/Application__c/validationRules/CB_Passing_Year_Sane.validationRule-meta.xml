@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CB_Passing_Year_Sane</fullName>
-    <active>true</active>
-    <description>Passing year must be a real year.</description>
-    <errorConditionFormula>AND(NOT(ISBLANK(Passing_Year__c)), OR(Passing_Year__c &lt; 1990, Passing_Year__c &gt; 2030))</errorConditionFormula>
-    <errorDisplayField>Passing_Year__c</errorDisplayField>
-    <errorMessage>Enter the year you passed or will pass (1990 to 2030).</errorMessage>
-</ValidationRule>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CB_Fee_Valid_To_After_From</fullName>
-    <active>true</active>
-    <description>The fee schedule cannot end before it starts.</description>
-    <errorConditionFormula>AND(NOT(ISBLANK(Valid_To__c)), Valid_To__c &lt; Valid_From__c)</errorConditionFormula>
-    <errorDisplayField>Valid_To__c</errorDisplayField>
-    <errorMessage>The fee schedule cannot end before it starts.</errorMessage>
-</ValidationRule>

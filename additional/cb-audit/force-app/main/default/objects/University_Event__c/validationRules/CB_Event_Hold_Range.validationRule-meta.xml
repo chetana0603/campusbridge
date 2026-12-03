@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CB_Event_Hold_Range</fullName>
-    <active>true</active>
-    <description>The payment hold must be between 30 seconds and 24 hours (86400 seconds).</description>
-    <errorConditionFormula>AND(NOT(ISBLANK(Fee_Hold_Seconds__c)), OR(Fee_Hold_Seconds__c &lt; 30, Fee_Hold_Seconds__c &gt; 86400))</errorConditionFormula>
-    <errorDisplayField>Fee_Hold_Seconds__c</errorDisplayField>
-    <errorMessage>The payment hold must be between 30 seconds and 24 hours (86400 seconds).</errorMessage>
-</ValidationRule>

@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CB_Charge_Discount_Within_Gross</fullName>
-    <active>true</active>
-    <description>The discount cannot be more than the charge.</description>
-    <errorConditionFormula>Discount_Amount__c &gt; Gross_Amount__c</errorConditionFormula>
-    <errorDisplayField>Discount_Amount__c</errorDisplayField>
-    <errorMessage>The discount cannot be more than the charge.</errorMessage>
-</ValidationRule>

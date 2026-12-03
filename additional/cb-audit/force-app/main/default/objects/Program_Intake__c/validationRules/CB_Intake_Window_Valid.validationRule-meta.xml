@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
-    <fullName>CB_Intake_Window_Valid</fullName>
-    <active>true</active>
-    <description>Applications must close after they open.</description>
-    <errorConditionFormula>AND(NOT(ISBLANK(Applications_Open__c)), NOT(ISBLANK(Applications_Close__c)), Applications_Close__c &lt;= Applications_Open__c)</errorConditionFormula>
-    <errorDisplayField>Applications_Close__c</errorDisplayField>
-    <errorMessage>Applications must close after they open.</errorMessage>
-</ValidationRule>
