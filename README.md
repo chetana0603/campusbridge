@@ -50,7 +50,7 @@ Contact → Program → Curriculum Version → Program Intake → Admission Pool
 
 | Area | What |
 | --- | --- |
-| Portal | `cbPortalHome`, `studentCoursesResults` (My Studies), `studentSummaryCard` |
+| Portal | `cbPortalHome`, `cbApplicantPortal`, `cbAdmissionsWorkspace`, `studentCoursesResults` (My Studies), `studentSummaryCard`, `studentTerm` |
 | Flows | Event register/cancel/approval/sweep, transfer request/decide, scholarship run, roster finalize, teacher assign, payment verify, exam withdraw, slot attendance, application submit/review |
 | Batch and scheduled | Offer expiry (hourly), case SLA, event hold sweep, allocation, roster, semester start |
 | Reports and dashboards | One dashboard per persona, backed by the `CampusBridgeReports` folder |
@@ -91,10 +91,11 @@ sf apex run test --target-org campusbridge --test-level RunLocalTests --code-cov
 
 `AcceptanceJourneyTest` covers the whole admission-to-enrolment chain end to end. Each service has its own test class (for example `RosterServiceTest`, `ResultServiceTest`, `FinanceServiceTest`, `EventServiceTest`).
 
-Latest run: see [`docs/test-results.txt`](docs/test-results.txt).
+Latest run (3 December 2026, `RunLocalTests`): **182 tests, all passing, 0% failing, 68% org-wide Apex coverage.** The full report is in [`docs/test-results.txt`](docs/test-results.txt).
 
-<!-- Fill in after running the tests: -->
-<!-- Tests passed: __ / __   Org-wide coverage: __% -->
+Org-wide coverage is below the 75% Salesforce requires for a production deployment. That limit does not apply to sandboxes or Developer Edition orgs, but it would need raising before a production release. An earlier run showed three failures; those were throwaway diagnostic classes used while debugging portal permissions, and they have been removed.
+
+The deploy command above was checked with a dry run against the development org and validates all 1,199 components.
 
 ## Lessons learned
 
