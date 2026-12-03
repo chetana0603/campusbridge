@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>CB_Registrar_App</members>
+        <members>CB_Admissions_App</members>
+        <members>CB_Finance_App</members>
+        <members>CB_Exams_App</members>
+        <members>CB_Events_App</members>
+        <members>CB_Dean_App</members>
+        <members>CB_HOD_App</members>
+        <members>CB_Faculty_App</members>
+        <name>CustomApplication</name>
+    </types>
+    <types>
+        <members>CB_Registrar_Navigation_Access</members>
+        <members>CB_Admissions_Navigation_Access</members>
+        <members>CB_Finance_Navigation_Access</members>
+        <members>CB_Exams_Navigation_Access</members>
+        <members>CB_Events_Navigation_Access</members>
+        <members>CB_Dean_Navigation_Access</members>
+        <members>CB_HOD_Navigation_Access</members>
+        <members>CB_Faculty_Navigation_Access</members>
+        <name>PermissionSet</name>
+    </types>
+    <version>62.0</version>
+</Package>

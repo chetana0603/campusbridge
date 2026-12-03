@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CB_Eligible_Requires_Verification</fullName>
+    <active>true</active>
+    <description>Prevents applications from being marked Eligible unless evidence has been verified.</description>
+    <errorConditionFormula>AND(
+    ISPICKVAL(Status__c, &quot;Eligible&quot;),
+    NOT(Evidence_Verified__c)
+)</errorConditionFormula>
+    <errorMessage>Verify the applicant&apos;s required evidence before marking this application Eligible.</errorMessage>
+</ValidationRule>

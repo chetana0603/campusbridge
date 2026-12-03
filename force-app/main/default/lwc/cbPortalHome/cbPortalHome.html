@@ -1,0 +1,131 @@
+<template>
+    <template if:true={isLoading}>
+        <lightning-spinner alternative-text="Loading"></lightning-spinner>
+    </template>
+
+    <template if:true={error}>
+        <div class="slds-box slds-theme_error">{error}</div>
+    </template>
+
+    <!-- ===================== STUDENT ===================== -->
+    <template if:true={isStudent}>
+        <div class="slds-box slds-box_x-small slds-m-bottom_small slds-theme_shade">
+            <h1 class="slds-text-heading_medium">{greeting}</h1>
+            <p class="slds-text-body_small">
+                <template if:true={hasSrn}>SRN {who.srn} &middot; </template>
+                <template if:true={hasPrn}>PRN {who.prn} &middot; </template>
+                {who.intake}
+            </p>
+        </div>
+        <c-student-summary-card></c-student-summary-card>
+        <c-student-term></c-student-term>
+        <c-student-courses-results></c-student-courses-results>
+    </template>
+
+    <!-- ===================== APPLICANT ===================== -->
+    <template if:true={isApplicant}>
+        <div class="slds-box slds-box_x-small slds-m-bottom_small slds-theme_shade">
+            <h1 class="slds-text-heading_medium">{greeting}</h1>
+            <p class="slds-text-body_small">Your CampusBridge application</p>
+        </div>
+
+        <template if:true={notice}>
+            <div class={noticeClass}>{notice}</div>
+        </template>
+
+        <template if:true={showOffer}>
+            <lightning-card title="You have an admission offer" icon-name="standard:approval">
+                <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+                    <p class="slds-m-bottom_small">{who.offerMessage}</p>
+                    <lightning-button variant="brand" label="Accept offer" onclick={handleAccept} disabled={busy}
+                        class="slds-m-right_x-small"></lightning-button>
+                    <lightning-button label="Decline" onclick={handleDecline} disabled={busy}></lightning-button>
+                </div>
+            </lightning-card>
+        </template>
+
+        <lightning-card title="Where your application stands" icon-name="standard:task">
+            <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+                <template if:true={who.statusText}>
+                    <p class="slds-m-bottom_small">{who.statusText}</p>
+                </template>
+                <template if:false={hasApplications}>
+                    <p class="slds-text-color_weak">You have not applied yet. Open <b>Apply</b> in the menu to start your
+                        application.</p>
+                </template>
+                <template if:true={hasApplications}>
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                        <thead>
+                            <tr class="slds-line-height_reset">
+                                <th scope="col">Intake</th>
+                                <th scope="col">Route</th>
+                                <th scope="col">Score</th>
+                                <th scope="col">Submitted</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={who.applications} for:item="a">
+                                <tr key={a.key}>
+                                    <td><b>{a.intake}</b></td>
+                                    <td>{a.route}</td>
+                                    <td>{a.merit}</td>
+                                    <td>
+                                        <lightning-formatted-date-time value={a.submittedAt} year="numeric" month="short"
+                                            day="2-digit"></lightning-formatted-date-time>
+                                    </td>
+                                    <td>
+                                        <span class={a.badgeClass}>{a.status}</span>
+                                        <template if:true={a.reason}>
+                                            <div class="slds-text-body_small slds-text-color_weak">{a.reason}</div>
+                                        </template>
+                                    </td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </template>
+            </div>
+        </lightning-card>
+
+        <template if:true={hasCharges}>
+            <lightning-card title="Your fees" icon-name="standard:currency">
+                <div class="slds-p-horizontal_medium slds-p-bottom_medium">
+                    <template if:true={hasDue}>
+                        <p class="slds-m-bottom_small">Amount due:
+                            <b><lightning-formatted-number value={who.amountDue} format-style="currency"
+                                    currency-code="INR"></lightning-formatted-number></b>
+                            &mdash; use <b>Pay</b> in the menu once you have paid.
+                        </p>
+                    </template>
+                    <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                        <thead>
+                            <tr>
+                                <th scope="col">Fee</th>
+                                <th scope="col">Amount</th>
+                                <th scope="col">Due</th>
+                                <th scope="col">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <template for:each={who.charges} for:item="c">
+                                <tr key={c.key}>
+                                    <td>{c.category}</td>
+                                    <td><lightning-formatted-number value={c.amount} format-style="currency"
+                                            currency-code="INR"></lightning-formatted-number></td>
+                                    <td><lightning-formatted-date-time value={c.dueDate} year="numeric" month="short"
+                                            day="2-digit"></lightning-formatted-date-time></td>
+                                    <td>{c.status}</td>
+                                </tr>
+                            </template>
+                        </tbody>
+                    </table>
+                </div>
+            </lightning-card>
+        </template>
+
+        <template if:true={who.problem}>
+            <p class="slds-text-color_weak slds-p-around_small">{who.problem}</p>
+        </template>
+    </template>
+</template>

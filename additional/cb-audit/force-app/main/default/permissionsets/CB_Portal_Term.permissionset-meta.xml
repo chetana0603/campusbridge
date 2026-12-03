@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>CB Portal Term</label>
+    <description>Lets portal students run the My Semester card.</description>
+    <hasActivationRequired>false</hasActivationRequired>
+    <classAccesses>
+        <apexClass>StudentTermPortal</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+</PermissionSet>

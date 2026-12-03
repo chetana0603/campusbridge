@@ -1,0 +1,10 @@
+Widget,Report full name,Grouping,Component type,Measure
+Applications by Status,CampusBridgeReports/CB_Applications_by_Status_y7b,Application__c.Status__c,Donut,RowCount
+Applications by Pool,CampusBridgeReports/CB_Applications_by_Pool,Application__c.Pool__c,Bar,RowCount
+Offers by Status,CampusBridgeReports/CB_Offers_by_Status,Admission_Offer__c.Status__c,Donut,RowCount
+Enrollments by Intake,CampusBridgeReports/CB_Seats_Filled_by_Intake,Program_Enrollment__c.Intake__c,Bar,RowCount
+Unpaid Charges (Count),CampusBridgeReports/CB_Unpaid_Charges_by_Category,Student_Charge__c.Category__c,Column,RowCount
+Payment Claims Awaiting Review,CampusBridgeReports/CB_Payments_Awaiting_Verification,Payment__c.Status__c,Column,RowCount
+Attendance by Status,CampusBridgeReports/CB_Attendance_by_Status,Attendance_Record__c.Status__c,Donut,RowCount
+Results by Grade,CampusBridgeReports/CB_Results_by_Grade,Result_Attempt__c.Grade_Code__c,Column,RowCount
+Event Registrations by Status,CampusBridgeReports/CB_Event_Registrations_by_Status,Event_Registration__c.Status__c,Bar,RowCount

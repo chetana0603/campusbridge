@@ -1,0 +1,1039 @@
+﻿{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yNi14SAC"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL45MQAS"
+          },
+          "Name": "Security User",
+          "Username": "insightssecurity@00ddl0000186trluay.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7lKWAQ"
+          },
+          "Name": "X00e1a000000N1wKAAS"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yNi16SAC"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL45PQAS"
+          },
+          "Name": "Platform Integration User",
+          "Username": "cloud@00ddl0000186trluay"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7kjWAA"
+          },
+          "Name": "sfdc_scrt2"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yNi17SAC"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL45NQAS"
+          },
+          "Name": "Chatter Expert",
+          "Username": "chatty.00ddl0000186trluay.zskpsblmea6r@chatter.salesforce.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7lPWAQ"
+          },
+          "Name": "X00e1a000000MWaTAAW"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yNi18SAC"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL45FQAS"
+          },
+          "Name": "Integration User",
+          "Username": "integration@00ddl0000186trluay.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7lLWAQ"
+          },
+          "Name": "X00e1a000000N1wLAAS"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yNi1BSAS"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL43dQAC"
+          },
+          "Name": "Chetana Vijaykumar",
+          "Username": "chetanavijaykumar030605@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7l9WAA"
+          },
+          "Name": "X00ex00000018ozh_128_09_04_12_1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yNi1DSAS"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL45PQAS"
+          },
+          "Name": "Platform Integration User",
+          "Username": "cloud@00ddl0000186trluay"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7kkWAA"
+          },
+          "Name": "sfdc_nc_constraints_engine_deploy"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000ydqaVSAQ"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tPUE1QAO"
+          },
+          "Name": "Admissions Tester",
+          "Username": "chetanav@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000evgwLWAQ"
+          },
+          "Name": "X00edL00000YJ5gLQAT"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yfu3sSAA"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL43dQAC"
+          },
+          "Name": "Chetana Vijaykumar",
+          "Username": "chetanavijaykumar030605@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000evZejWAE"
+          },
+          "Name": "CB_Admissions"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyDB8SAM"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL43dQAC"
+          },
+          "Name": "Chetana Vijaykumar",
+          "Username": "chetanavijaykumar030605@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1I4vWAE"
+          },
+          "Name": "AccessDevOpsCenterNamedCredentials"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyGSTSA2"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJdQAO"
+          },
+          "Name": "Divya Dean",
+          "Username": "cb.dean@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7lGWAQ"
+          },
+          "Name": "X00e1a000000MWa8AAG"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyGSUSA2"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJeQAO"
+          },
+          "Name": "Harish HOD-CSE",
+          "Username": "cb.hod.cse@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7lGWAQ"
+          },
+          "Name": "X00e1a000000MWa8AAG"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyGSVSA2"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJfQAO"
+          },
+          "Name": "Farah Faculty",
+          "Username": "cb.faculty@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000eq7lGWAQ"
+          },
+          "Name": "X00e1a000000MWa8AAG"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyWH0SAM"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJdQAO"
+          },
+          "Name": "Divya Dean",
+          "Username": "cb.dean@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1JKLWA2"
+          },
+          "Name": "CB_Dean"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyWH1SAM"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJeQAO"
+          },
+          "Name": "Harish HOD-CSE",
+          "Username": "cb.hod.cse@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1JLxWAM"
+          },
+          "Name": "CB_HOD"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000yyWH2SAM"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJfQAO"
+          },
+          "Name": "Farah Faculty",
+          "Username": "cb.faculty@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1JNZWA2"
+          },
+          "Name": "CB_Faculty"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z0H4FSAU"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTeUvQAK"
+          },
+          "Name": "CampusBridge Portal Site Guest User",
+          "Username": "campusbridge_portal@00ddl0000186trluay.org.force.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1zoEWAQ"
+          },
+          "Name": "X00edL00000YNeZ4QAL"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkeSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtxQAG"
+          },
+          "Name": "Aditi Rao",
+          "Username": "cb.aditi.rao@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkfSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtyQAG"
+          },
+          "Name": "Bhavna Iyer",
+          "Username": "cb.bhavna.iyer@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkgSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtzQAG"
+          },
+          "Name": "Charan Reddy",
+          "Username": "cb.charan.reddy@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkhSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu0QAG"
+          },
+          "Name": "Ananya Applicant",
+          "Username": "cb.ananya.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkiSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu1QAG"
+          },
+          "Name": "Rohan Applicant",
+          "Username": "cb.rohan.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkjSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtxQAG"
+          },
+          "Name": "Aditi Rao",
+          "Username": "cb.aditi.rao@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1NcTWAU"
+          },
+          "Name": "CB_Student"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VkkSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtyQAG"
+          },
+          "Name": "Bhavna Iyer",
+          "Username": "cb.bhavna.iyer@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1NcTWAU"
+          },
+          "Name": "CB_Student"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VklSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtzQAG"
+          },
+          "Name": "Charan Reddy",
+          "Username": "cb.charan.reddy@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1NcTWAU"
+          },
+          "Name": "CB_Student"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z2VknSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu1QAG"
+          },
+          "Name": "Rohan Applicant",
+          "Username": "cb.rohan.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1Ne5WAE"
+          },
+          "Name": "CB_Applicant"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z5JGhSAM"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUyPxQAK"
+          },
+          "Name": "pes1ug23cs161",
+          "Username": "pes1ug23cs162@pesu.pes.edu"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1Ne5WAE"
+          },
+          "Name": "CB_Applicant"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z5UqOSAU"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tV0JhQAK"
+          },
+          "Name": "chetanavijay36",
+          "Username": "chetanavijay36@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z5Y2oSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL43dQAC"
+          },
+          "Name": "Chetana Vijaykumar",
+          "Username": "chetanavijaykumar030605@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z5YnXSAU"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUyPxQAK"
+          },
+          "Name": "pes1ug23cs161",
+          "Username": "pes1ug23cs162@pesu.pes.edu"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z5onRSAQ"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tV0JhQAK"
+          },
+          "Name": "chetanavijay36",
+          "Username": "chetanavijay36@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1Ne5WAE"
+          },
+          "Name": "CB_Applicant"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000z5onSSAQ"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tV0JhQAK"
+          },
+          "Name": "chetanavijay36",
+          "Username": "chetanavijay36@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zEQAxSAO"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJfQAO"
+          },
+          "Name": "Farah Faculty",
+          "Username": "cb.faculty@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f6eb7WAA"
+          },
+          "Name": "CB_Faculty_Navigation_Access"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zEai7SAC"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJeQAO"
+          },
+          "Name": "Harish HOD-CSE",
+          "Username": "cb.hod.cse@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f6eb9WAA"
+          },
+          "Name": "CB_HOD_Navigation_Access"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zEnaRSAS"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJdQAO"
+          },
+          "Name": "Divya Dean",
+          "Username": "cb.dean@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f6eb4WAA"
+          },
+          "Name": "CB_Dean_Navigation_Access"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zGAd1SAG"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tL43dQAC"
+          },
+          "Name": "Chetana Vijaykumar",
+          "Username": "chetanavijaykumar030605@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f76yjWAA"
+          },
+          "Name": "CB_Admin_Bypass"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zIAc9SAG"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtxQAG"
+          },
+          "Name": "Aditi Rao",
+          "Username": "cb.aditi.rao@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f8GjAWAU"
+          },
+          "Name": "CB_Portal_Extras"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zIAcASAW"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtxQAG"
+          },
+          "Name": "Aditi Rao",
+          "Username": "cb.aditi.rao@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zIAcBSAW"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu0QAG"
+          },
+          "Name": "Ananya Applicant",
+          "Username": "cb.ananya.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f8GjAWAU"
+          },
+          "Name": "CB_Portal_Extras"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zIAcCSAW"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu0QAG"
+          },
+          "Name": "Ananya Applicant",
+          "Username": "cb.ananya.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zIcRtSAK"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu0QAG"
+          },
+          "Name": "Ananya Applicant",
+          "Username": "cb.ananya.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1NcTWAU"
+          },
+          "Name": "CB_Student"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zLGD9SAO"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tPUE1QAO"
+          },
+          "Name": "Admissions Tester",
+          "Username": "chetanav@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000evZejWAE"
+          },
+          "Name": "CB_Admissions"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zLGDASA4"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tPUE1QAO"
+          },
+          "Name": "Admissions Tester",
+          "Username": "chetanav@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f6eb3WAA"
+          },
+          "Name": "CB_Admissions_Navigation_Access"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zwbLqSAI"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tjDDpQAM"
+          },
+          "Name": "chetanav365",
+          "Username": "chetanav365@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f1Ne5WAE"
+          },
+          "Name": "CB_Applicant"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zwbLrSAI"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tjDDpQAM"
+          },
+          "Name": "chetanav365",
+          "Username": "chetanav365@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zwhnpSAA"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tjDDpQAM"
+          },
+          "Name": "chetanav365",
+          "Username": "chetanav365@gmail.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f20p7WAA"
+          },
+          "Name": "X00edL00000YNfIDQA1"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zxR2nSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtyQAG"
+          },
+          "Name": "Bhavna Iyer",
+          "Username": "cb.bhavna.iyer@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zxR2oSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUyPxQAK"
+          },
+          "Name": "pes1ug23cs161",
+          "Username": "pes1ug23cs162@pesu.pes.edu"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zxR2pSAE"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtzQAG"
+          },
+          "Name": "Charan Reddy",
+          "Username": "cb.charan.reddy@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      },
+      {
+        "attributes": {
+          "type": "PermissionSetAssignment",
+          "url": "/services/data/v68.0/sobjects/PermissionSetAssignment/0PadL00000zxqInSAI"
+        },
+        "Assignee": {
+          "attributes": {
+            "type": "User",
+            "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu1QAG"
+          },
+          "Name": "Rohan Applicant",
+          "Username": "cb.rohan.applicant@mindful-bear-s0lx2i.com"
+        },
+        "PermissionSet": {
+          "attributes": {
+            "type": "PermissionSet",
+            "url": "/services/data/v68.0/sobjects/PermissionSet/0PSdL00000f3VuzWAE"
+          },
+          "Name": "CB_Person_Details"
+        }
+      }
+    ],
+    "totalSize": 49,
+    "done": true
+  },
+  "warnings": []
+}

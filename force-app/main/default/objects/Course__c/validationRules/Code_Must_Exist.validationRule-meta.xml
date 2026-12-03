@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Code_Must_Exist</fullName>
+    <active>true</active>
+    <errorConditionFormula>ISBLANK(Code__c)</errorConditionFormula>
+    <errorMessage>Course code is missing. Enter the Code Credit Digit, Scheme Year and Department so the code can be generated.</errorMessage>
+</ValidationRule>

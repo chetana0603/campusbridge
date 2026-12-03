@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Scholarship_Award__c</fullName>
+    <deleteConstraint>SetNull</deleteConstraint>
+    <label>Scholarship Award</label>
+    <referenceTo>Scholarship_Award__c</referenceTo>
+    <relationshipLabel>Student Charges</relationshipLabel>
+    <relationshipName>Student_Charges</relationshipName>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Lookup</type>
+</CustomField>

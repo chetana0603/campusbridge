@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CB_Pool_Range_Valid</fullName>
+    <active>true</active>
+    <description>The maximum eligible value cannot be lower than the minimum.</description>
+    <errorConditionFormula>AND(NOT(ISBLANK(Minimum_Eligible__c)), NOT(ISBLANK(Maximum_Eligible__c)), Maximum_Eligible__c &lt; Minimum_Eligible__c)</errorConditionFormula>
+    <errorDisplayField>Maximum_Eligible__c</errorDisplayField>
+    <errorMessage>The maximum eligible value cannot be lower than the minimum.</errorMessage>
+</ValidationRule>

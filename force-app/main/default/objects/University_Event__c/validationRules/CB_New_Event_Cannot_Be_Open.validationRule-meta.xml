@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CB_New_Event_Cannot_Be_Open</fullName>
+    <active>true</active>
+    <description>New events must start as Draft/ to be approved.</description>
+    <errorConditionFormula>AND(
+  ISNEW(),
+  ISPICKVAL(Status__c, &quot;Open&quot;),
+  NOT($Permission.CB_Bypass_Event_Status)
+)</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>A new event starts as Draft or to be Approved. Submit it for approval and the Dean will open it.</errorMessage>
+</ValidationRule>

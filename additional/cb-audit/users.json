@@ -1,0 +1,431 @@
+﻿{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL43dQAC"
+        },
+        "Name": "Chetana Vijaykumar",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgHQAX"
+          },
+          "Name": "System Administrator",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VCzxQAG"
+            },
+            "Name": "Salesforce"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL45FQAS"
+        },
+        "Name": "Integration User",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgIQAX"
+          },
+          "Name": "Analytics Cloud Integration User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD02QAG"
+            },
+            "Name": "Analytics Cloud Integration User"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL45GQAS"
+        },
+        "Name": "Automated Process",
+        "Profile": null,
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL45LQAS"
+        },
+        "Name": "Data.com Clean",
+        "Profile": null,
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL45MQAS"
+        },
+        "Name": "Security User",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgNQAX"
+          },
+          "Name": "Analytics Cloud Security User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD02QAG"
+            },
+            "Name": "Analytics Cloud Integration User"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL45NQAS"
+        },
+        "Name": "Chatter Expert",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgOQAX"
+          },
+          "Name": "Chatter Free User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD04QAG"
+            },
+            "Name": "Chatter Free"
+          }
+        },
+        "IsActive": false,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tL45PQAS"
+        },
+        "Name": "Platform Integration User",
+        "Profile": null,
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tPUE1QAO"
+        },
+        "Name": "Admissions Tester",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YJ5gLQAT"
+          },
+          "Name": "CB Minimum Access",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VCzxQAG"
+            },
+            "Name": "Salesforce"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJdQAO"
+        },
+        "Name": "Divya Dean",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgVQAX"
+          },
+          "Name": "Standard Platform User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD07QAG"
+            },
+            "Name": "Salesforce Platform"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJeQAO"
+        },
+        "Name": "Harish HOD-CSE",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgVQAX"
+          },
+          "Name": "Standard Platform User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD07QAG"
+            },
+            "Name": "Salesforce Platform"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tTFJfQAO"
+        },
+        "Name": "Farah Faculty",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YFJgVQAX"
+          },
+          "Name": "Standard Platform User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD07QAG"
+            },
+            "Name": "Salesforce Platform"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tTeUvQAK"
+        },
+        "Name": "CampusBridge Portal Site Guest User",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNeZ4QAL"
+          },
+          "Name": "CampusBridge Portal Profile",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000042TrRyQAK"
+            },
+            "Name": "Guest User License"
+          }
+        },
+        "IsActive": true,
+        "ContactId": null
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtxQAG"
+        },
+        "Name": "Aditi Rao",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": true,
+        "ContactId": "003dL00002i2mmVQAQ"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtyQAG"
+        },
+        "Name": "Bhavna Iyer",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": false,
+        "ContactId": "003dL00002i2mmWQAQ"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tUKtzQAG"
+        },
+        "Name": "Charan Reddy",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": false,
+        "ContactId": "003dL00002i2mmXQAQ"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu0QAG"
+        },
+        "Name": "Ananya Applicant",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": true,
+        "ContactId": "003dL00002iJxTRQA0"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tUKu1QAG"
+        },
+        "Name": "Rohan Applicant",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": true,
+        "ContactId": "003dL00002iJxTSQA0"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tUyPxQAK"
+        },
+        "Name": "pes1ug23cs161",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": false,
+        "ContactId": "003dL00002iNVK5QAO"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tV0JhQAK"
+        },
+        "Name": "chetanavijay36",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": true,
+        "ContactId": "003dL00002iNSCYQA4"
+      },
+      {
+        "attributes": {
+          "type": "User",
+          "url": "/services/data/v68.0/sobjects/User/005dL00001tjDDpQAM"
+        },
+        "Name": "chetanav365",
+        "Profile": {
+          "attributes": {
+            "type": "Profile",
+            "url": "/services/data/v68.0/sobjects/Profile/00edL00000YNfIDQA1"
+          },
+          "Name": "CB Portal User",
+          "UserLicense": {
+            "attributes": {
+              "type": "UserLicense",
+              "url": "/services/data/v68.0/sobjects/UserLicense/100dL000041VD0EQAW"
+            },
+            "Name": "Customer Community Plus"
+          }
+        },
+        "IsActive": true,
+        "ContactId": "003dL00002jYpI5QAK"
+      }
+    ],
+    "totalSize": 20,
+    "done": true
+  },
+  "warnings": []
+}

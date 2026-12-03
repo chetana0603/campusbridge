@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>CB_Pool_Within_Intake</fullName>
+    <active>true</active>
+    <description>A pool cannot have more seats than its intake has.</description>
+    <errorConditionFormula>Capacity__c &gt; Program_Intake__r.Capacity__c</errorConditionFormula>
+    <errorDisplayField>Capacity__c</errorDisplayField>
+    <errorMessage>A pool cannot have more seats than its intake has.</errorMessage>
+</ValidationRule>

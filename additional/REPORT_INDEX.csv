@@ -1,0 +1,9 @@
+﻿Report API Name,Salesforce Label,Custom Object,Grouping Fields,Filters,Important limitation
+CB_Applications_by_Pool,CB Applications by Pool,Application__c,Pool__c,,Application counts grouped by admission pool. Compare with the existing Applications by Status report.
+CB_Offers_by_Status,CB Offers by Status,Admission_Offer__c,Status__c,,Admission offer counts grouped by offer status.
+CB_Seats_Filled_by_Intake,CB Enrollments by Intake,Program_Enrollment__c,Intake__c,,Enrollment counts per intake. Not a capacity utilization percentage.
+CB_Unpaid_Charges_by_Category,CB Unpaid Charges by Category,Student_Charge__c,Category__c,Status__c notEqual Paid; Status__c notEqual Voided,Counts charge records not Paid or Voided by fee category. Not an outstanding balance or net cash figure.
+CB_Payments_Awaiting_Verification,CB Payments Awaiting Verification,Payment__c,Status__c,Status__c equals Draft,"Payments in Draft claim status, pending finance verification."
+CB_Attendance_by_Status,CB Attendance by Status,Attendance_Record__c,Status__c,,Attendance record counts by status. Not students below 75 percent attendance.
+CB_Results_by_Grade,CB Results by Grade,Result_Attempt__c,Grade__c,,Result attempt counts by grade. Verify Grade__c exists; this is not a course pass-rate metric.
+CB_Event_Registrations_by_Status,CB Event Registrations by Status,Event_Registration__c,Status__c,,Event registration counts by status. Per-event chart needs the event lookup field after verification.

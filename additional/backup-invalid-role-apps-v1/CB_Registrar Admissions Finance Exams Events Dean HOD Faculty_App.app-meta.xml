@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <brand>
+        <headerColor>#1B568C</headerColor>
+        <shouldOverrideOrgTheme>false</shouldOverrideOrgTheme>
+    </brand>
+    <description>University registrar operations: admissions, enrollment, semester administration and reporting. Review applications, verify evidence, allocate offers and finalize student rosters. Student charges, payment verification, fee schedules and scholarship monitoring. Exam sittings, student exam bookings, marking and published results. Event approval, attendee registrations and registration monitoring. University-level event approvals, enrollments and reports. Department oversight, course offerings, faculty assignment and transfer review. Teaching sections, attendance records and course work.</description>
+    <formFactors>Large</formFactors>
+    <isNavAutoTempTabsDisabled>false</isNavAutoTempTabsDisabled>
+    <isNavPersonalizationDisabled>false</isNavPersonalizationDisabled>
+    <isNavTabPersistenceDisabled>false</isNavTabPersistenceDisabled>
+    <label>CampusBridge Registrar CampusBridge Admissions CampusBridge Finance CampusBridge Exams CampusBridge Events CampusBridge Dean CampusBridge HOD CampusBridge Faculty</label>
+    <navType>Standard</navType>
+    <tabs>standard-Dashboard</tabs>
+    <tabs>Program_Intake__c</tabs>
+    <tabs>Admission_Pool__c</tabs>
+    <tabs>Application__c</tabs>
+    <tabs>Program_Enrollment__c</tabs>
+    <tabs>Semester_Enrollment__c</tabs>
+    <tabs>standard-Contact</tabs>
+    <tabs>Admission_Offer__c</tabs>
+    <tabs>Student_Charge__c</tabs>
+    <tabs>Payment__c</tabs>
+    <tabs>Fee_Schedule__c</tabs>
+    <tabs>Scholarship_Award__c</tabs>
+    <tabs>Exam_Sitting__c</tabs>
+    <tabs>Exam_Registration__c</tabs>
+    <tabs>Result_Attempt__c</tabs>
+    <tabs>Course_Registration__c</tabs>
+    <tabs>University_Event__c</tabs>
+    <tabs>Event_Registration__c</tabs>
+    <tabs>Course_Offering__c</tabs>
+    <tabs>Department__c</tabs>
+    <tabs>Class_Session__c</tabs>
+    <tabs>Attendance_Record__c</tabs>
+    <tabs>standard-report</tabs>
+    <uiType>Lightning</uiType>
+</CustomApplication>

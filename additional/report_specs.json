@@ -1,0 +1,124 @@
+[
+  {
+    "api": "CB_Applications_by_Pool",
+    "label": "CB Applications by Pool",
+    "obj": "Application__c",
+    "grouping": [
+      "Pool__c"
+    ],
+    "fields": [
+      "Pool__c",
+      "Status__c",
+      "Merit_Value__c"
+    ],
+    "desc": "Application counts grouped by admission pool. Compare with the existing Applications by Status report."
+  },
+  {
+    "api": "CB_Offers_by_Status",
+    "label": "CB Offers by Status",
+    "obj": "Admission_Offer__c",
+    "grouping": [
+      "Status__c"
+    ],
+    "fields": [
+      "Status__c"
+    ],
+    "desc": "Admission offer counts grouped by offer status."
+  },
+  {
+    "api": "CB_Seats_Filled_by_Intake",
+    "label": "CB Enrollments by Intake",
+    "obj": "Program_Enrollment__c",
+    "grouping": [
+      "Intake__c"
+    ],
+    "fields": [
+      "Intake__c",
+      "SRN__c"
+    ],
+    "desc": "Enrollment counts per intake. Not a capacity utilization percentage."
+  },
+  {
+    "api": "CB_Unpaid_Charges_by_Category",
+    "label": "CB Unpaid Charges by Category",
+    "obj": "Student_Charge__c",
+    "grouping": [
+      "Category__c"
+    ],
+    "fields": [
+      "Category__c",
+      "Status__c",
+      "Gross_Amount__c"
+    ],
+    "filters": [
+      [
+        "Status__c",
+        "notEqual",
+        "Paid"
+      ],
+      [
+        "Status__c",
+        "notEqual",
+        "Voided"
+      ]
+    ],
+    "desc": "Counts charge records not Paid or Voided by fee category. Not an outstanding balance or net cash figure."
+  },
+  {
+    "api": "CB_Payments_Awaiting_Verification",
+    "label": "CB Payments Awaiting Verification",
+    "obj": "Payment__c",
+    "grouping": [
+      "Status__c"
+    ],
+    "fields": [
+      "Status__c",
+      "Receipt_Reference__c",
+      "Amount__c"
+    ],
+    "filters": [
+      [
+        "Status__c",
+        "equals",
+        "Draft"
+      ]
+    ],
+    "desc": "Payments in Draft claim status, pending finance verification."
+  },
+  {
+    "api": "CB_Attendance_by_Status",
+    "label": "CB Attendance by Status",
+    "obj": "Attendance_Record__c",
+    "grouping": [
+      "Status__c"
+    ],
+    "fields": [
+      "Status__c"
+    ],
+    "desc": "Attendance record counts by status. Not students below 75 percent attendance."
+  },
+  {
+    "api": "CB_Results_by_Grade",
+    "label": "CB Results by Grade",
+    "obj": "Result_Attempt__c",
+    "grouping": [
+      "Grade__c"
+    ],
+    "fields": [
+      "Grade__c"
+    ],
+    "desc": "Result attempt counts by grade. Verify Grade__c exists; this is not a course pass-rate metric."
+  },
+  {
+    "api": "CB_Event_Registrations_by_Status",
+    "label": "CB Event Registrations by Status",
+    "obj": "Event_Registration__c",
+    "grouping": [
+      "Status__c"
+    ],
+    "fields": [
+      "Status__c"
+    ],
+    "desc": "Event registration counts by status. Per-event chart needs the event lookup field after verification."
+  }
+]

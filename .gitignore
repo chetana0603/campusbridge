@@ -1,0 +1,7 @@
+.sfdx/
+.sf/
+node_modules/
+*.log
+.env
+authurl*.txt
+*.key
